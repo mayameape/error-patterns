@@ -56,23 +56,23 @@
 <body>
 
 <div class="field" id="field">
-  <div class="lbl" id="lbl">Out-of-pocket max</div>
+  <div class="lbl" id="lbl">Field label</div>
   <div class="mfield" id="mfield">
     <input class="mf-in" id="inp" type="text" inputmode="decimal" placeholder="Enter amount" autocomplete="off" aria-labelledby="lbl" aria-describedby="hint">
     <button type="button" class="mf-ico" id="ico" data-tip="View attempts" aria-label="View attempts to fetch this value" aria-haspopup="dialog" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5093 3.92295C10.5219 3.06134 9.25195 2.59337 7.94162 2.60834C6.63129 2.62331 5.37233 3.12016 4.40494 4.0041C3.43755 4.88803 2.82945 6.09719 2.69665 7.40086C2.65934 7.76715 2.33215 8.03384 1.96586 7.99653C1.59956 7.95922 1.33287 7.63203 1.37018 7.26574C1.53618 5.63615 2.2963 4.12471 3.50554 3.01979C4.71478 1.91486 6.28847 1.2938 7.92639 1.27509C9.5643 1.25639 11.1518 1.84134 12.3859 2.91836C13.6201 3.99537 14.4145 5.48906 14.6177 7.11443C14.8209 8.7398 14.4186 10.3831 13.4875 11.7307C12.5564 13.0784 11.1618 14.0361 9.56965 14.4212C7.97753 14.8062 6.29938 14.5916 4.85536 13.8184C4.0069 13.364 3.27417 12.7355 2.70008 11.9822V13.3333C2.70008 13.7015 2.40161 14 2.03342 14C1.66523 14 1.36675 13.7015 1.36675 13.3333V9.99996C1.36675 9.63177 1.66523 9.3333 2.03342 9.3333H2.3512C2.36155 9.33305 2.37188 9.33306 2.38219 9.3333H5.36675C5.73494 9.3333 6.03342 9.63177 6.03342 9.99996C6.03342 10.3682 5.73494 10.6666 5.36675 10.6666H3.41807C3.91108 11.4959 4.62338 12.1817 5.4848 12.643C6.64001 13.2616 7.98253 13.4332 9.25623 13.1252C10.5299 12.8172 11.6456 12.051 12.3905 10.9729C13.1354 9.89473 13.4572 8.5801 13.2947 7.27981C13.1321 5.97951 12.4966 4.78456 11.5093 3.92295ZM8.00005 4.66667C8.36824 4.66667 8.66672 4.96514 8.66672 5.33333V7.72386L9.80479 8.86193C10.0651 9.12228 10.0651 9.54439 9.80479 9.80474C9.54444 10.0651 9.12233 10.0651 8.86198 9.80474L7.52865 8.4714C7.40362 8.34638 7.33338 8.17681 7.33338 8V5.33333C7.33338 4.96514 7.63186 4.66667 8.00005 4.66667Z" fill="#495057"/></svg></button>
   </div>
-  <div class="hint" id="hint">Unavailable in Stedi and portal. Call payer and enter manually.</div>
+  <div class="hint" id="hint">Unavailable from source systems. Call payer and enter manually.</div>
   <div class="note" id="note">↳ Entered manually</div>
 </div>
 
 <div class="scrim" id="scrim"></div>
 <div class="pop" id="pop" role="dialog" aria-labelledby="pt" tabindex="-1">
-  <div class="pt" id="pt">Out-of-pocket max - attempts</div>
+  <div class="pt" id="pt">Field label - attempts</div>
   <div class="ps">All agentic attempts to determine this value</div>
   <div>
-    <div class="tli"><div class="tlt">Attempted to match the plan to a history in the KB</div><div class="tlm"><span class="pill">No match</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
-    <div class="tli"><div class="tlt">Ran a portal check (x3)</div><div class="tlm"><span class="pill">Unavailable</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
-    <div class="tli"><div class="tlt">Ran a Stedi 270/271 check and looked for an out-of-pocket maximum</div><div class="tlm"><span class="pill">Not returned</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
+    <div class="tli"><div class="tlt">Placeholder text describing the first attempt</div><div class="tlm"><span class="pill">No match</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
+    <div class="tli"><div class="tlt">Placeholder text describing the second attempt</div><div class="tlm"><span class="pill">Unavailable</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
+    <div class="tli"><div class="tlt">Placeholder text describing the third attempt, long enough to wrap onto a second line</div><div class="tlm"><span class="pill">Not returned</span><span class="tld">· 01/01/2026, 10:00am</span></div></div>
   </div>
 </div>
 
